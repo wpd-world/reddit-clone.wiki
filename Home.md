@@ -2,9 +2,9 @@ Welcome to the reddit-clone roadmap!
 
 Features to implement:
 
-1) _Remove create subbeddit option._
+1) ~Remove create subbeddit option.~
 
-2) Copy across(manually) the content(posts) from the zeronet site. _
+2) _Copy across(manually) the content(posts) from the zeronet site. _
 
 3) Add in our logo and name in place of the current beddit logo and name. Also in the site description. 
 
