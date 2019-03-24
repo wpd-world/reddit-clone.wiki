@@ -6,7 +6,7 @@ Features to implement:
 
 2) Copy across(manually) the content(posts) from the zeronet site. 
 
-3) Add in our logo and name in place of the current beddit logo and name.
+3) Add in our logo and name in place of the current beddit logo and name. Also in the site description. 
 
 4) Add in moderator users and moderator features for those users, such as; Deleting other users comments, Deleting users posts, banning users. 
 
