@@ -16,7 +16,7 @@ Features to implement:
 
 7) Setup our own media hosting and intergrate this into the site so we can upload directly from it(possible p2p).
 
-
+8) Add our site to TOR
 
 
 
