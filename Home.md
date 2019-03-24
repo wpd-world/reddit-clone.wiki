@@ -22,3 +22,4 @@ Features to implement:
 
 10) Fix the timestamps on posts so they are the correct time, currently showing as 25 mins ago. 
 
+11) Add new sorting options to posts such as; top of today, top of the week, and so on. 
