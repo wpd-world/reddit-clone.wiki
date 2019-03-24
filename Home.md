@@ -20,3 +20,5 @@ Features to implement:
 
 9) Add a sticky post option for mod users. 
 
+10) Fix the timestamps on posts so they are the correct time, currently showing as 25 mins ago. 
+
