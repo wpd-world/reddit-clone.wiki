@@ -16,8 +16,7 @@ Features to implement:
 
 7) Setup our own media hosting and intergrate this into the site so we can upload directly from it(possible p2p).
 
-8) Add our site to TOR
+8) Make our site accessible through tor, as well as on the clearnet. 
 
-
-
+9) Add a sticky post option for mod users. 
 
